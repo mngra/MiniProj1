@@ -1,13 +1,9 @@
 <template>
-  <footer class="bg-dark text-white pt-4 pb-3">
+  <footer class="bg-dark text-white pt-4 pb-3 fixed-bottom">
         <div class="container">
-            <!-- Estrutura Flex para responsividade:
-                 - Mobile: flex-column, conteúdo centralizado (justify-content-center)
-                 - Desktop: flex-row, conteúdo distribuído (justify-content-sm-between) -->
             <div class="d-flex flex-column flex-sm-row justify-content-center justify-content-sm-between align-items-center pt-3 border-top border-secondary">
-                
                 <!-- Copyright -->
-                <p class="mb-2 mb-sm-0 text-center text-sm-start small opacity-75">&copy; 2025 Mário Nogueira. Desenvolvido com Bootstrap 5.</p>
+                <p class="mb-2 mb-sm-0 text-center text-sm-start small opacity-75">&copy; 2025 Mário Nogueira. Desenvolvido em Vue.js.</p>
                 
                 <!-- Lista de Redes Sociais -->
                 <ul class="list-unstyled d-flex mb-0">
